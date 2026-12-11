@@ -138,3 +138,15 @@
   height: 15px;
   flex: 0 0 auto;
 }
+
+
+/* Identidad visual del canal de WhatsApp */
+.service-social-link--whatsapp-channel {
+  border-color: rgba(47,130,87,.3);
+  color: #28794d;
+  background: #fff;
+}
+.service-social-link--whatsapp-channel:hover {
+  border-color: #2f8257;
+  background: #f2faf5;
+}
