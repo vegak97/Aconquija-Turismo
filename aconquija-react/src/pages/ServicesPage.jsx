@@ -45,6 +45,7 @@ function ServiceCard({ provider }) {
           <div className="service-contacts">
             {provider.phones.map(phone => <WhatsAppLink key={phone} phone={phone} />)}
           </div>
+          {provider.whatsappChannelUrl && <a className="service-social-link service-social-link--whatsapp-channel" href={provider.whatsappChannelUrl} target="_blank" rel="noreferrer">Canal de WhatsApp</a>}
           {provider.instagram && (
             <a className="service-social-link service-social-link--instagram" href={provider.instagramUrl || `https://www.instagram.com/${provider.instagram.replace(/^@/, '')}/`} target="_blank" rel="noreferrer">
               <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5" /><circle cx="12" cy="12" r="4" /><circle className="service-instagram-dot" cx="17.6" cy="6.7" r="1" /></svg>
