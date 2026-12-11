@@ -1,4 +1,11 @@
 
+### 2026-12-10T21:55:47-03:00 — Actualizar datos de contacto e imagen de Hospedaje El Fortín
+
+- **Archivos afectados:** `src/data/serviceProviders.js`; `Registro.md`.
+- **Cambio concreto:** se actualizó el WhatsApp de Hospedaje El Fortín a `3835519149`, se incorporaron sus enlaces confirmados de Instagram y Facebook, se asignó la ubicación de Google Maps y la fotografía local `imagenes/servicios/ElFortin.webp`.
+- **Motivo y autorización:** petición directa del usuario; el número nuevo fue confirmado el 2026-12-10.
+- **Resultado:** datos actualizados en `main` y revisados estáticamente. No se ejecutaron lint, compilación ni pruebas visuales en navegador.
+
 ### 2026-11-27T19:26:43-03:00 — Incorporar fotografía y estilo de Facebook en Portal del Nevado
 
 - **Archivos afectados:** `src/data/serviceProviders.js`; `src/pages/ServicesPage.jsx`; `src/styles/services.css`; `Registro.md`.
