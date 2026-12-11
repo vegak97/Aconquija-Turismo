@@ -1,4 +1,11 @@
 
+### 2026-12-11T00:01:16-03:00 — Completar la ficha de Bar Manuelah
+
+- **Archivos afectados:** `src/data/serviceProviders.js`; `Registro.md`.
+- **Cambio concreto:** se incorporó la reseña histórica y gastronómica proporcionada, el enlace de Facebook, la ubicación de Google Maps y la fotografía local `imagenes/servicios/Manuela.webp`. Se conservaron la localidad, el teléfono y el identificador de Instagram que ya figuraban en la ficha.
+- **Motivo y autorización:** petición directa del usuario para completar la ficha de Bar Manuelah en «Dónde comer».
+- **Resultado:** datos actualizados en `main` y revisados estáticamente; se confirmó que `Manuela.webp` existe en el repositorio. No se ejecutaron lint, compilación ni pruebas visuales en navegador.
+
 ### 2026-12-10T23:17:45-03:00 — Ampliar lateralmente la imagen de Cabañas Aires del Nevado
 
 - **Archivos afectados:** `src/styles/services.css`; `Registro.md`.
