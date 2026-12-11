@@ -1,4 +1,11 @@
 
+### 2026-12-10T23:02:00-03:00 — Completar la ficha de Cabañas Aires del Nevado
+
+- **Archivos afectados:** `src/data/serviceProviders.js`; `Registro.md`.
+- **Cambio concreto:** se completó la ficha existente de Cabañas Aires del Nevado con la descripción y el equipamiento proporcionados, el enlace de Facebook, la cuenta y URL de Instagram, la ubicación de Google Maps y la fotografía local `imagenes/servicios/AiresDelNevado.webp`. Se conservó el teléfono que ya figuraba en el directorio (`3834796337`).
+- **Motivo y autorización:** petición directa del usuario el 2026-12-10.
+- **Resultado:** datos actualizados en `main` y revisados estáticamente; se confirmó que el archivo de imagen indicado existe en el repositorio. No se ejecutaron lint, compilación ni pruebas visuales en navegador.
+
 ### 2026-12-10T21:55:47-03:00 — Actualizar datos de contacto e imagen de Hospedaje El Fortín
 
 - **Archivos afectados:** `src/data/serviceProviders.js`; `Registro.md`.
