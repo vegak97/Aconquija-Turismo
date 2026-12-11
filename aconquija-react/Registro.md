@@ -1,4 +1,11 @@
 
+### 2026-12-10T23:17:45-03:00 — Ampliar lateralmente la imagen de Cabañas Aires del Nevado
+
+- **Archivos afectados:** `src/styles/services.css`; `Registro.md`.
+- **Cambio concreto:** se amplió al 115 % el ancho de la imagen de Cabañas Aires del Nevado y se desplazó un 7,5 % hacia la izquierda para extenderla de forma equilibrada por ambos costados. El ajuste conserva `object-fit: contain` y se limita a esa tarjeta.
+- **Motivo y autorización:** petición directa del usuario para probar una imagen más ancha y evaluar visualmente el resultado.
+- **Resultado:** cambio aplicado en `main` y revisado estáticamente. No se ejecutaron lint, compilación ni pruebas visuales en navegador.
+
 ### 2026-12-10T23:09:46-03:00 — Ajustar el encuadre de la imagen de Cabañas Aires del Nevado
 
 - **Archivos afectados:** `src/pages/ServicesPage.jsx`; `src/styles/services.css`; `Registro.md`.
