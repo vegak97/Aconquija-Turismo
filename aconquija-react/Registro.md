@@ -1,4 +1,12 @@
 
+### 2026-12-11T00:41:11-03:00 — Incorporar Local Bombón en Comercios y compras
+
+- **Archivos afectados:** `src/data/serviceProviders.js`; `src/pages/ServicesPage.jsx`; `src/styles/services.css`; `Registro.md`.
+- **Cambio concreto:** se agregó la ficha de Local Bombón en la categoría «Comercios y compras», con localidad Buena Vista, reseña proporcionada, fotografía local `imagenes/servicios/Bombon.webp`, enlace de Google Maps, perfil de Instagram y botón independiente para su canal de WhatsApp. Se confirmó que el archivo de imagen existe en el repositorio con B mayúscula en el nombre.
+- **Motivo y autorización:** petición directa del usuario para crear la tarjeta; localidad confirmada posteriormente como Buena Vista y fotografía informada como subida.
+- **Resultado:** cambios aplicados en `main` y revisados estáticamente. No se ejecutaron lint, compilación ni pruebas visuales en navegador.
+
+
 ### 2026-12-11T00:01:16-03:00 — Completar la ficha de Bar Manuelah
 
 - **Archivos afectados:** `src/data/serviceProviders.js`; `Registro.md`.
