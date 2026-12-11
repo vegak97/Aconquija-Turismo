@@ -24,7 +24,7 @@ function ServiceCard({ provider }) {
 
   return (
     <article className={`service-provider-card${expanded ? ' is-expanded' : ''}`}>
-      <div className="service-provider-image">
+      <div className={`service-provider-image${provider.name === 'Cabañas Aires del Nevado' ? ' service-provider-image--aires-del-nevado' : ''}`}>
         {hasImage
           ? <img src={provider.image} alt={provider.name} loading="lazy" />
           : <div className="service-image-placeholder"><span>Fotografía pendiente</span></div>}
