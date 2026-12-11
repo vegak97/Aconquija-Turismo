@@ -20,7 +20,7 @@ const entries = [
   ["Bar El Rincón del Visitante","Buena Vista","comer"],
   ["La Casa del Buen Sabor","Buena Vista","comer","3834669514,3835162485"],
   ["Sandwichería Analia","Buena Vista","comer"],
-  ["Bar Manuelah","Buena Vista","comer","2236895378","Manuelah_resto","Manuelah"],
+  ["Bar Manuelah","Buena Vista","comer","2236895378","Manuelah_resto","https://www.facebook.com/share/1FvpruJx2d/",null,"En las raíces de Aconquija, en la zona de El Pantanito, Manuela y Horacio supieron construir con esfuerzo y cariño un hogar donde nunca faltó pan, amor ni trabajo. Ella amasaba cada día con sus manos panes que perfumaban la montaña, mientras él, tras largas jornadas en Vialidad Provincial, encontraba en la mesa familiar el verdadero descanso.\\n\\nDe ese legado de sencillez, unión y pasión por compartir nació Manuelah: un nombre que une a Manuela y Horacio, pero también a toda una familia que decidió continuar su historia a través de la gastronomía.\\n\\nDesde hace más de 10 años, este rincón abre sus puertas con la misma calidez de aquel hogar: ofreciendo buena comida, un ambiente auténtico y, en verano, noches con espectáculos que hacen vibrar a locales y turistas.\\n\\nManuelah no es solo un restaurante: es un homenaje, un abrazo y un pedacito de Aconquija servido en cada plato.","imagenes/servicios/Manuela.webp","https://share.google/gblBBp0hxTIHSCJC2"],
   ["Bar Captus","Buena Vista","comer"],
   ["Pastelería Potrero del Clavillo","Alamito","comer","3834335247","potrerodelclavillo"],
   ["Heladería Santa Rita","Alamito","comer","3865201146","santaritaheladeria"],
