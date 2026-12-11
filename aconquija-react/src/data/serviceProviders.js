@@ -112,6 +112,7 @@ const entries = [
   ["Kiosco David Espinosa","Charquiadero","compras"],
   ["Venta de Artesanías Cardo Hueso","Las Pampas","compras"],
   ["Despensa La Curva","Río Potrero","compras"],
+  ["Local Bombón","Buena Vista","compras",null,"local_bombon43",null,null,"💕 Local Bombón es tu tienda ideal, donde encontrás todo en un solo lugar: ropa para damas y caballeros, prendas casuales y elegantes, vestidos, zapatillas, sandalias, borcegos, carteras y artículos de bazar. ¡Variedad, estilo y opciones para toda la familia! ✨","imagenes/servicios/Bombon.webp","https://maps.app.goo.gl/BbUxstRZkfx2Fy4o8?g_st=aw","https://www.instagram.com/local_bombon43?lqvp=MnFsN2hiNzhheHd5",null,"https://whatsapp.com/channel/0029VbDwNYvBfxoFku6rT31m"],
   ["Despensa Gael","Yunka Suma","compras","3836227908"],
 ];
 
@@ -121,7 +122,7 @@ export const serviceCategories = [
   { id: "compras", label: "Comercios y compras", description: "Comercios, productos regionales y servicios útiles durante tu visita.", icon: "shopping-bag" },
 ];
 
-export const serviceProviders = entries.map(([name, locality, category, phones, instagram, facebook, _facebookSearch, description, image, mapUrl, instagramUrl, bookingUrl]) => ({
+export const serviceProviders = entries.map(([name, locality, category, phones, instagram, facebook, _facebookSearch, description, image, mapUrl, instagramUrl, bookingUrl, whatsappChannelUrl]) => ({
   id: name.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, ""),
   name,
   locality,
@@ -134,4 +135,5 @@ export const serviceProviders = entries.map(([name, locality, category, phones, 
   mapUrl: mapUrl || "",
   instagramUrl: instagramUrl || "",
   bookingUrl: bookingUrl || "",
+  whatsappChannelUrl: whatsappChannelUrl || "",
 }));
