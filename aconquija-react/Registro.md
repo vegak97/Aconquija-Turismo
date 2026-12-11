@@ -1,4 +1,11 @@
 
+### 2026-12-10T23:09:46-03:00 — Ajustar el encuadre de la imagen de Cabañas Aires del Nevado
+
+- **Archivos afectados:** `src/pages/ServicesPage.jsx`; `src/styles/services.css`; `Registro.md`.
+- **Cambio concreto:** se añadió una clase específica a la imagen de la tarjeta de Cabañas Aires del Nevado y se configuró `object-fit: contain` para mostrar la fotografía completa dentro del espacio disponible, sin modificar el encuadre de las demás tarjetas.
+- **Motivo y autorización:** petición directa del usuario para adaptar únicamente la imagen de la última carta agregada.
+- **Resultado:** cambio aplicado en `main` y revisado estáticamente. No se ejecutaron lint, compilación ni pruebas visuales en navegador.
+
 ### 2026-12-10T23:02:00-03:00 — Completar la ficha de Cabañas Aires del Nevado
 
 - **Archivos afectados:** `src/data/serviceProviders.js`; `Registro.md`.
